@@ -1,0 +1,1 @@
+"""AI Teacher API v1 Routes."""
